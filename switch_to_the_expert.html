@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Switch to the Expert — Wireframe</title>
+	
+
+  <style>
+    :root {
+      --ink:#000;
+      --muted:#777;
+      --line:#a4dad2;
+      --bg:#fff;
+      --accent:#222;
+		--butten:#2abb9c;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .row{display:grid;grid-template-columns:1.5fr 1fr;gap:24px}
+ 
+    .card{border:1px dashed var(--line);background:#fff;border-radius:14px;padding:20px}
+    .chip{display:inline-block;border:1px dashed var(--line);padding:6px 10px;border-radius:999px;font-size:12px;color:var(--muted)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:2px solid var(--ink);border-radius:12px;background:#fff;font-weight:700;text-decoration:none;color:var(--butten)}
+    .btn.primary{background:var(--butten);color:#fff}
+    .grid{display:grid;gap:16px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    header,footer{border-bottom:1px dashed var(--line)}
+    header .container, footer .container{display:flex;align-items:center;justify-content:space-between}
+    .logo{
+    width: 160px;
+    height: 32px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    font-weight: 700
+}
+    .hero{padding:28px 0}
+    .hero h1{font-size:40px;line-height:1.1;margin:0 0 10px}
+    .hero p{color:var(--muted);font-size:18px;margin:0 0 18px}
+    .tagline{border:1px dashed var(--line);padding:12px;border-radius:12px;color:var(--muted)}
+    .section-title{font-size:22px;margin:0 0 8px}
+    .kpi{display:flex;align-items:center;gap:10px}
+    .kpi .box{width:56px;height:56px;border:2px dashed var(--line);border-radius:10px}
+    .table{display:grid;grid-template-columns:1fr 1fr;border:1px dashed var(--line);border-radius:12px;overflow:hidden}
+    .table div{padding:12px 14px;border-bottom:1px dashed var(--line)}
+    .table div:nth-child(odd){border-right:1px dashed var(--line)}
+    form .field{display:grid;gap:6px;margin-bottom:12px}
+    input,select,textarea{width:100%;padding:12px;border:1px dashed var(--line);border-radius:10px;background:#fff}
+    .micro{font-size:12px;color:var(--muted)}
+    .trust-strip{display:flex;gap:16px;flex-wrap:wrap}
+    .trust-item{border:1px dashed var(--line);border-radius:10px;padding:10px 12px;color:var(--muted);font-weight:600}
+    .disclaimer{color:var(--muted);font-size:12px;line-height:1.6}
+    @media (max-width: 900px){
+      .row{grid-template-columns:1fr}
+      .grid.cols-3{grid-template-columns:1fr}
+      header .container, footer .container{flex-direction:column;gap:10px}
+      .hero h1{font-size:32px}
+    }
+  .table1 {display:grid;grid-template-columns:1fr 1fr;border:1px dashed var(--line);border-radius:12px;overflow:hidden}
+  </style>
+	
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="logo"><img src="images/logo.png" width="180" height="48"  style="border:0px;" alt=""/></div>
+      
+     
+    </div>
+  </header>
+	
+	
+	
+	
+
+  <!-- HERO + FORM -->
+  <section class="container hero">
+    <div class="row">
+		
+		<div id="lead" class="card" style="background: #e4faf7">
+        <h3 class="section-title">Let’s match you to the right expert</h3>
+        <p class="micro">Answer a few quick prompts - under a minute.</p>
+        <form>
+          <div class="field">
+            <label>Name</label>
+            <input type="text" placeholder="Your full name" />
+          </div>
+          <div class="grid cols-2">
+            <div class="field">
+              <label>Mobile</label>
+              <input type="tel" placeholder="10-digit number" />
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input type="email" placeholder="name@example.com" />
+            </div>
+          </div>
+          <div class="field">
+            <label>Location / City</label>
+            <input type="text" placeholder="e.g., Kochi" />
+          </div>
+
+          <!-- ENGAGEMENT STEP: pain-point as quick select -->
+          <div class="field">
+            <label>What’s your biggest challenge today?</label>
+            <select>
+              <option selected disabled>Choose one…</option>
+              <option>I don’t get timely support</option>
+              <option>Investing feels confusing</option>
+              <option>I want expert-backed guidance</option>
+              <option>Unhappy with current broker</option>
+              <option>Want to switch my DP account</option>
+            </select>
+          </div>
+
+          <!-- Optional micro question for routing -->
+          <div class="field">
+            <label>How soon do you want help?</label>
+            <div class="grid cols-3">
+              <button type="button" class="btn">ASAP</button>
+              <button type="button" class="btn">Today</button>
+              <button type="button" class="btn">This Week</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <button class="btn primary" style="width:100%">Get My Expert Call</button>
+            <div class="micro">By submitting, you agree to be contacted by our team.</div>
+          </div>
+        </form>
+      </div>
+		
+		
+		
+		
+		
+		
+      <!-- Left: Message -->
+      <div class="card" style="background: #e4faf7"> <img src="images/Banner.gif" width="100%" alt=""/>
+        <div></div><br>
+
+        <h1 style="padding-left: 10px">Switch to real expertise - not just bots</h1>
+        <p style="padding-left: 10px">When markets dip, you deserve human guidance. Walk into 500+ branches or get a call from an expert. Seamless DP switch from any broker.</p>
+		  <br>
+
+        <div style="display:flex;gap:25px;flex-wrap:wrap">
+        <a href="#lead" class="btn primary">Talk to a Wealth Expert</a>   <div style=" " class="kpi">
+         
+			
+			<div class="box" style="border:0px"><img src="images/icon01.jpg" width="50" height="50" alt=""/></div>
+          <div>
+            <strong>500+ Branches</strong><br/>
+            <span class="micro">Real conversations. Real accountability.</span>
+          </div>
+        </div></div>
+        
+      </div>
+
+      <!-- Right: Lead Form (engaging) -->
+      
+    </div>
+  </section>
+
+  <!-- PAIN → SOLUTION TABLE -->
+  <section class="container">
+    <div class="row">
+      <div class="card" style="background: #e4faf7">
+        <h3 class="section-title">Why investors are switching</h3>
+        <div class="table">
+          <div><strong>Your Pain</strong></div>
+          <div><strong>With Geojit</strong></div>
+          <div><img src="images/emoji.gif" width="20" height="20"  "alt=""/> &nbsp;&nbsp;Endless IVR & chatbots </div>
+			
+			
+          <div>&#9989; Real people in 500+ branches</div>
+          <div><img src="images/emoji.gif" width="20" height="20"  "alt=""/> &nbsp;&nbsp;Confusing, generic advice</div>
+          <div>&#9989; Research-backed guidance</div>
+          <div><img src="images/emoji.gif" width="20" height="20"  "alt=""/>&nbsp;&nbsp;Panic during volatility</div>
+          <div> &#9989;&nbsp;Human support when it matters</div>
+          <div><img src="images/emoji.gif" width="20" height="20"  "alt=""/> &nbsp;Platform issues, delays</div>
+          <div>&#9989; Seamless DP account switch</div>
+        </div>
+      </div>
+
+      <div class="card" style="background: #e4faf7">
+ <h3 class="section-title">What you can access</h3>
+       <div >
+		   <div class="grid cols-1">
+              <button type="button" class="btn">ASmartfolios (Baskets)</button>
+              <button type="button" class="btn"> Portfolio Management Services</button>
+              <button type="button" class="btn">Equities / Derivatives / Commodities</button>
+			   <button type="button" class="btn">  Mutual Funds & SIPs</button>
+         </div>
+          
+       
+       
+       </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="container">
+    <div class="card" style="background: #e4faf7">
+      <h3 class="section-title">Trusted by serious investors</h3>
+      <div class="trust-strip">
+        <div class="trust-item">Legacy</div>
+        <div class="trust-item">500+ Branches</div>
+        <div class="trust-item">SEBI / AMFI Registered</div>
+        <div class="trust-item">Expert Research</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="container">
+    <div class="card" style="text-align:center; background: #2abb9c;">
+      <h3 class="section-title" style="color:#fff; font-size: 25px;">Your wealth deserves more than a chatbot</h3>
+      <p class="micro" style="color:#fff; font-size: 18px;">Walk in or request a call. We’ll take it from there.</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+        <a href="#" class="btn primary" style="background:#a4dad2; color: #000; ">Speak to an Expert</a>
+       
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER / DISCLAIMER (placeholder) -->
+  <footer>
+    <div class="container">
+      <div class="disclaimer">
+        <strong>Disclaimer (placeholder):</strong> Investments in securities markets are subject to market risks. Read all related documents carefully before investing. Non-exchange products distributed as per regulations.
+      </div>
+       
+    </div>
+  </footer>
+</body>
+		<script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+</html>
